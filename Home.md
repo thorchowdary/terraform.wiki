@@ -13,10 +13,10 @@ only reading of existing resource
 ex: region, ami id, default vpc id
 
 `**syntax:**`
-* data "provider_resourcename" "logical name"{
-*   filters{
-* }
-* }
+  data "provider_resourcename" "logical name"{
+   filters{
+ }
+ }
 
 
 **resource:**
